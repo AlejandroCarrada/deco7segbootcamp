@@ -9,12 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Un dipswitch y lo que hae cambiar es el numero del segmento que se esta usando  
 
 ## How to test
 
-Explain how to use your project
-
+Conecta todo y que empieza a prenderse los leds
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Solo necesitas un dipswich de 4 entradas y un display de 7 segmentos
