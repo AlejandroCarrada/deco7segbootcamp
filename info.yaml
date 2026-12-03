@@ -3,7 +3,7 @@ project:
   title:        "deco7seg"      # Project title
   author:       "Alejandro Carrada"      # Your name
   discord:      "JUASJUASJUAS"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  "Modulo decodigicador de decimal a dsplay de 7 segmentos"      # One line description of what your project does
+  description:  "Modulo decodificador de decimal a display de 7 segmentos"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
 
@@ -37,7 +37,7 @@ pinout:
   uo[1]: "SEG_B"
   uo[2]: "SEG_C"
   uo[3]: "SEG_D"
-  uo[4]: "SEG_E
+  uo[4]: "SEG_E"
   uo[5]: "SEG_F"
   uo[6]: "SEG_G"
   uo[7]: ""
